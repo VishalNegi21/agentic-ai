@@ -1,0 +1,16 @@
+pydantic
+langchain
+langchain-core
+langchain-community
+langchain-groq
+requests
+tavily-python
+python-dotenv
+langchainhub
+langchain-tavily
+beautifulsoup4>=4.12.0
+readability-lxml 
+trafilatura
+requests>=2.31.0
+lxml>=5.0.0
+streamlit
